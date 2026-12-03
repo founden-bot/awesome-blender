@@ -363,6 +363,7 @@
 - [bpy-dev/blender-mcp](https://github.com/bpy-dev/blender-mcp) : Enhanced Blender MCP distribution offering standalone `bpy` execution, runtime API documentation lookup, and benchmark tooling. ![][gpl]
 - [Blender Assembly Skill](https://github.com/ProfRino/Blender-MCP-Assembly-Skill) : Geometry-planning agent skill for Blender MCP workflows that verifies connections, primitive scaling, rotations, and object overlaps to prevent common AI modeling errors.
 - [dcc-mcp-blender](https://github.com/dcc-mcp/dcc-mcp-blender) : Typed Blender MCP add-on in the multi-DCC `dcc-mcp` ecosystem enabling AI agents to model, edit UVs, rig, build materials, and render scenes. ![][mit]
+- [Almighty 3D Blender Workflow & MCP](https://github.com/founden-bot/almighty-blender-workflow) : Blender 4.x add-on, headless batch prep CLI, and keyless remote MCP server (`you.almighty/3d-tools`) for normalizing floor pivots, packing PBR textures, and exporting GLB/FBX assets to Godot 4, Unity, Unreal Engine 5, and Three.js. ![][mit]
 
 <p align="right"><sub><a href="#table">↑ Back to top</a></sub></p>
 
